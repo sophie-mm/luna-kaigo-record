@@ -2,7 +2,7 @@
 /* ルナの介護記録 service worker
    ページ（index.html）は network-first：オンラインなら常に最新版を取りに行き、
    オフラインのときだけキャッシュを表示します。更新が届きやすい方式です。 */
-var CACHE = "luna-kaigo-record-v2";
+var CACHE = "luna-kaigo-record-v3";
 var PRECACHE = [
   "./",
   "./index.html",
